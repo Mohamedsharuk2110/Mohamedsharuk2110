@@ -1,0 +1,396 @@
+name: Daily Coding Challenge
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "47 1 * * *"
+
+  push:
+    paths:
+      - ".github/workflows/daily.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-coding
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Generate daily coding challenge
+        shell: python
+        run: |
+          import os
+          from pathlib import Path
+          from datetime import datetime, date
+          from zoneinfo import ZoneInfo
+
+          today = datetime.now(
+              ZoneInfo("Asia/Kolkata")
+          ).date()
+
+          folder = Path("daily-practice")
+          folder.mkdir(exist_ok=True)
+
+          start_file = folder / "start.txt"
+
+          if not start_file.exists():
+              start_file.write_text(
+                  today.isoformat(),
+                  encoding="utf-8"
+              )
+
+          start_date = date.fromisoformat(
+              start_file.read_text().strip()
+          )
+
+          day = (today - start_date).days + 1
+
+          challenges = [
+              (
+                  "Second Largest Number",
+                  "Find the second largest distinct number.",
+                  "[80, 95, 95, 72]",
+                  "80"
+              ),
+              (
+                  "Reverse a String",
+                  "Reverse the given string.",
+                  "Hello",
+                  "olleH"
+              ),
+              (
+                  "Palindrome",
+                  "Check whether the string is a palindrome.",
+                  "madam",
+                  "True"
+              ),
+              (
+                  "Factorial",
+                  "Calculate the factorial of a number.",
+                  "5",
+                  "120"
+              ),
+              (
+                  "Prime Number",
+                  "Check whether a number is prime.",
+                  "17",
+                  "True"
+              ),
+              (
+                  "Fibonacci Series",
+                  "Generate the first N Fibonacci numbers.",
+                  "5",
+                  "[0, 1, 1, 2, 3]"
+              ),
+              (
+                  "Remove Duplicates",
+                  "Remove duplicates while preserving order.",
+                  "[1, 2, 2, 3]",
+                  "[1, 2, 3]"
+              ),
+              (
+                  "Binary Search",
+                  "Find the zero-based index of a target.",
+                  "[1, 3, 5, 7], target=5",
+                  "2"
+              ),
+              (
+                  "Missing Number",
+                  "Find the missing number from 1 to 5.",
+                  "[1, 2, 4, 5]",
+                  "3"
+              ),
+              (
+                  "Two Sum",
+                  "Return indices of two numbers adding to target.",
+                  "[2, 7, 11, 15], target=9",
+                  "[0, 1]"
+              ),
+              (
+                  "Character Frequency",
+                  "Count occurrences of each character.",
+                  "aabbc",
+                  "a:2, b:2, c:1"
+              ),
+              (
+                  "Balanced Parentheses",
+                  "Check whether brackets are balanced.",
+                  "([])",
+                  "True"
+              ),
+              (
+                  "Move Zeroes",
+                  "Move all zeroes to the end.",
+                  "[0, 1, 0, 3]",
+                  "[1, 3, 0, 0]"
+              ),
+              (
+                  "Merge Sorted Arrays",
+                  "Merge two sorted arrays.",
+                  "[1, 3], [2, 4]",
+                  "[1, 2, 3, 4]"
+              ),
+              (
+                  "EvaluX CA Conversion",
+                  "Convert marks out of 100 into marks out of 20.",
+                  "85",
+                  "17"
+              ),
+              (
+                  "Weighted Evaluation",
+                  "Calculate marks using 60:40 weightage.",
+                  "80, 90",
+                  "84"
+              ),
+              (
+                  "Average Marks",
+                  "Calculate average student marks.",
+                  "[70, 80, 90]",
+                  "80"
+              ),
+              (
+                  "Grade Classification",
+                  "Return A for 90 or above, otherwise B.",
+                  "95",
+                  "A"
+              ),
+              (
+                  "Attendance Calculator",
+                  "Calculate attendance percentage.",
+                  "45 attended, 50 total",
+                  "90%"
+              ),
+              (
+                  "Student Ranking",
+                  "Sort marks in descending order.",
+                  "[75, 95, 85]",
+                  "[95, 85, 75]"
+              ),
+              (
+                  "Human Review Detection",
+                  "Flag score differences greater than 10.",
+                  "70, 85",
+                  "Review Required"
+              ),
+              (
+                  "Mean Calculation",
+                  "Calculate arithmetic mean.",
+                  "[2, 4, 6, 8]",
+                  "5"
+              ),
+              (
+                  "Median Calculation",
+                  "Calculate median.",
+                  "[7, 1, 5]",
+                  "5"
+              ),
+              (
+                  "Min Max Normalization",
+                  "Normalize values between zero and one.",
+                  "[10, 20, 30]",
+                  "[0, 0.5, 1]"
+              ),
+              (
+                  "Model Accuracy",
+                  "Calculate classification accuracy.",
+                  "Actual=[1,0,1], Predicted=[1,0,0]",
+                  "66.67%"
+              ),
+              (
+                  "Precision",
+                  "Calculate TP divided by TP plus FP.",
+                  "TP=8, FP=2",
+                  "0.8"
+              ),
+              (
+                  "Recall",
+                  "Calculate TP divided by TP plus FN.",
+                  "TP=9, FN=1",
+                  "0.9"
+              ),
+              (
+                  "Cosine Similarity",
+                  "Calculate cosine similarity between vectors.",
+                  "[1,0], [0,1]",
+                  "0"
+              ),
+              (
+                  "RAG Document Chunking",
+                  "Split text into chunks of three words.",
+                  "AI makes learning more effective",
+                  "[AI makes learning, more effective]"
+              ),
+              (
+                  "AI Document Retrieval",
+                  "Return the document with most matching query words.",
+                  "Query=AI, Documents=[Python, AI Learning]",
+                  "AI Learning"
+              )
+          ]
+
+          index = (day - 1) % len(challenges)
+          cycle = (day - 1) // len(challenges)
+
+          title, problem, sample, expected = challenges[index]
+
+          if (day + cycle) % 2 == 1:
+              language = "Python"
+              extension = "py"
+          else:
+              language = "Java"
+              extension = "java"
+
+          if index < 7:
+              difficulty = "Beginner"
+          elif index < 21:
+              difficulty = "Intermediate"
+          else:
+              difficulty = "Advanced"
+
+          repository = os.environ["GITHUB_REPOSITORY"]
+          branch = os.environ["GITHUB_REF_NAME"]
+
+          solution_path = (
+              f"daily-practice/solutions/"
+              f"{today.isoformat()}.{extension}"
+          )
+
+          solution_url = (
+              f"https://github.com/{repository}/new/"
+              f"{branch}?filename={solution_path}"
+          )
+
+          content = f"""# Daily Coding Challenge
+
+          ## Day {day} — {title}
+
+          | Details | Information |
+          |---|---|
+          | Date | {today} |
+          | Language | {language} |
+          | Difficulty | {difficulty} |
+          | Challenge | {index + 1}/30 |
+          | Round | {cycle + 1} |
+
+          ---
+
+          ## Problem Statement
+
+          {problem}
+
+          ## Sample Input
+
+          `{sample}`
+
+          ## Expected Output
+
+          `{expected}`
+
+          ## Your Tasks
+
+          - [ ] Understand the problem
+          - [ ] Write your own solution
+          - [ ] Test edge cases
+          - [ ] Calculate time complexity
+          - [ ] Calculate space complexity
+
+          ---
+
+          ## Submit Your Solution
+
+          [Write today's {language} solution]({solution_url})
+
+          ---
+
+          **Mohamed Sharuk | AI & Data Science**
+
+          Learn. Practice. Improve. Repeat.
+          """
+
+          readme = folder / "README.md"
+
+          readme.write_text(
+              content,
+              encoding="utf-8"
+          )
+
+          print("Daily challenge generated successfully")
+          print("Day:", day)
+          print("Challenge:", title)
+          print("Language:", language)
+
+      - name: Commit and push daily challenge
+        shell: python
+        run: |
+          import os
+          import subprocess
+
+          def git(*args):
+              subprocess.run(
+                  ["git", *args],
+                  check=True
+              )
+
+          git(
+              "config",
+              "user.name",
+              "github-actions[bot]"
+          )
+
+          git(
+              "config",
+              "user.email",
+              "41898282+github-actions[bot]@users.noreply.github.com"
+          )
+
+          git(
+              "add",
+              "daily-practice/README.md",
+              "daily-practice/start.txt"
+          )
+
+          result = subprocess.run(
+              ["git", "diff", "--cached", "--quiet"]
+          )
+
+          if result.returncode == 0:
+              print("No changes required today.")
+
+          elif result.returncode == 1:
+              branch = os.environ["GITHUB_REF_NAME"]
+
+              git(
+                  "commit",
+                  "-m",
+                  "Daily coding challenge update [automated]"
+              )
+
+              git(
+                  "pull",
+                  "--rebase",
+                  "origin",
+                  branch
+              )
+
+              git(
+                  "push",
+                  "origin",
+                  f"HEAD:{branch}"
+              )
+
+              print("Successfully published!")
+
+          else:
+              raise RuntimeError("Git comparison failed")
