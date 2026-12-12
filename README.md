@@ -92,7 +92,7 @@ A prototype for reviewing contracts, drafting documents, researching legal quest
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Mohamedsharuk2110&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true" height="165" alt="Mohamed Sharuk's GitHub statistics" />
+<img src="./assets/profile/stats.svg" height="165" alt="Mohamed Sharuk's GitHub statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamedsharuk2110&amp;layout=compact&amp;hide_border=true&amp;langs_count=8" height="165" alt="Most used languages in public repositories" />
 
 </div>
@@ -108,7 +108,7 @@ A prototype for reviewing contracts, drafting documents, researching legal quest
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mohamedsharuk2110/Mohamedsharuk2110/profile-assets/activity.svg" width="95%" alt="Daily GitHub contributions for the past 30 days" />
+  <img src="./assets/profile/activity.svg" width="95%" alt="Daily GitHub contributions for the past 30 days" />
 </p>
 
 ## 🐍 Contribution Graph
@@ -118,8 +118,8 @@ A prototype for reviewing contracts, drafting documents, researching legal quest
 ### Watch my contributions come alive! 🚀
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamedsharuk2110/Mohamedsharuk2110/profile-assets/github-snake-dark.svg" />
-  <img alt="Snake animation following my GitHub contributions" src="https://raw.githubusercontent.com/Mohamedsharuk2110/Mohamedsharuk2110/profile-assets/github-snake.svg" width="95%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/github-snake-dark.svg" />
+  <img alt="Snake animation following my GitHub contributions" src="./assets/profile/github-snake.svg" width="95%" />
 </picture>
 
 [View my GitHub activity](https://github.com/Mohamedsharuk2110?tab=overview)
