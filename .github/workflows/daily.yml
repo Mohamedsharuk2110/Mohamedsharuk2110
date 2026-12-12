@@ -104,3 +104,4 @@ jobs:
             git commit -m "Post daily coding exercise [automated]"
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF"
+          fi
