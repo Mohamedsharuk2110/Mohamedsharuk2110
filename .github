@@ -1,24 +1,32 @@
-name: Generate Contribution Snake
+name: Update profile graphics
 
 on:
-  schedule:
-    - cron: "0 0 * * *"
-
   workflow_dispatch:
-
+  schedule:
+    - cron: "17 1,13 * * *"
   push:
-    branches:
-      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+concurrency:
+  group: profile-graphics
+  cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
   generate:
-    permissions:
-      contents: write
-
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
-      - name: Generate contribution snake
+      - name: Prepare folder
+        run: mkdir -p dist
+
+      - name: Generate light and dark snakes
+        id: snake
+        continue-on-error: true
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -26,10 +34,54 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Publish snake animation
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          build_dir: dist
-          target_branch: output
+      - name: Draw activity using the GitHub contribution calendar
+        id: graph
+        continue-on-error: true
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        shell: python
+        run: |
+          import json, os, subprocess
+          from pathlib import Path
+          query = """query($login:String!) {
+            user(login:$login) { contributionsCollection {
+              contributionCalendar { weeks { contributionDays { date contributionCount } } }
+            } }
+          }"""
+          data = json.loads(subprocess.check_output([
+              "gh", "api", "graphql", "-f", "query=" + query, "-f", "login=" + os.environ["LOGIN"]
+          ]))
+          weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+          days = [d for week in weeks for d in week["contributionDays"]][-30:]
+          if len(days) != 30:
+              raise ValueError("Incomplete calendar")
+          counts = [int(d["contributionCount"]) for d in days]
+          peak = max(1, max(counts))
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" font-family="Arial,sans-serif">',
+                 '<rect width="900" height="245" rx="16" fill="#0d1117"/>',
+                 f'<text x="30" y="36" font-size="20" fill="#f0f6fc">{sum(counts)} contributions in the last 30 days</text>']
+          for y, label in [(66, peak), (198, 0)]:
+              svg.append(f'<path d="M52 {y}H870" stroke="#30363d"/><text x="41" y="{y+5}" text-anchor="end" fill="#a1acba" font-size="15">{label}</text>')
+          for i, count in enumerate(counts):
+              x, h = 61 + i * 27.5, max(2, 132 * count / peak)
+              date = days[i]["date"]
+              color = "#39d353" if count else "#484f58"
+              svg.append(f'<rect x="{x}" y="{198-h}" width="19" height="{h}" rx="2" fill="{color}"><title>{date} · {count}</title></rect>')
+              if i in (0, 7, 14, 21, 29):
+                  svg.append(f'<text x="{x+9}" y="224" text-anchor="middle" fill="#a1acba" font-size="15">{date[5:]}</text>')
+          Path("dist/activity.svg").write_text("".join(svg) + "</svg>", encoding="utf-8")
+
+      - name: Publish available graphics
+        if: steps.snake.outcome == 'success' || steps.graph.outcome == 'success'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ github.token }}
+          publish_branch: profile-assets
+          publish_dir: ./dist
+          keep_files: true
+          enable_jekyll: true
+
+      - name: Flag any failed generator
+        if: steps.snake.outcome == 'failure' || steps.graph.outcome == 'failure'
+        run: exit 1
