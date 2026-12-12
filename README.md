@@ -1,33 +1,17 @@
 <div align="center">
 
-# 👋 Hi, I'm MOHAMED SHARUK
+# 👋 Hi, I'm Mohamed Sharuk
 
-### AI & Data Science Engineering Student | Developer
+### AI & Data Science Engineering Student · UI/UX Designer · Developer
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=UI%2FUX+Designer;AI+%26+Data+Science+Engineering+Student;Java+Developer;AI+%26+Automation+Enthusiast;Building+Real-World+Projects" alt="Typing Animation"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Designing+interfaces+in+Figma;Building+AI+tools+with+Python;Learning+Java+and+automation" alt="Designing interfaces in Figma, building AI tools with Python and learning Java" />
 
-<p>
-Third-year Artificial Intelligence & Data Science engineering student passionate about
-building useful digital products by combining <b>UI/UX Design, Artificial Intelligence,
-Data Science and Software Development.</b>
-</p>
+I design interfaces and build AI-powered web applications. My current focus is helping educators review assignments and explain grades.
 
-<p>
-  <a href="https://github.com/Mohamedsharuk2110">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamedsharuk2110)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohamed-sharukkhan-87531732b)
+[![Portfolio](https://img.shields.io/badge/Portfolio-5046E5?style=for-the-badge&logo=vercel&logoColor=white)](https://mohamed-sharuk-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharuk0410mohamed@gmail.com)
 
 </div>
 
@@ -35,139 +19,72 @@ Data Science and Software Development.</b>
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing a **Bachelor of Engineering in Artificial Intelligence & Data Science**
-- 📚 Currently in my **3rd Year**
-- 🎨 Interested in **UI/UX Design, Product Design and User-Centric Thinking**
-- 🤖 Exploring **Artificial Intelligence, AI Automation and AI-powered applications**
-- 📊 Interested in **Data Science, Data Analytics and Data-Driven Solutions**
-- ☕ Building my programming skills with **Java**
-- 🌐 Exploring **Web Development and Application Development**
-- 🚀 Interested in building **practical real-world projects**
-- 📚 Continuously learning and improving my technical and design skills
+I'm a third-year B.Tech student in Artificial Intelligence and Data Science at Dhaanish Ahmed Institute of Technology, Coimbatore.
 
----
+- 🎨 I prototype user journeys in Figma and build responsive interfaces.
+- 📊 I use Python to explore data and evaluate machine learning models.
+- ☕ I'm strengthening my Java skills through hands-on projects.
 
 ## 🔭 Currently Working On
 
-- 🔭 Building: **Al-Powered Assignment Evaluation & Human-in-the-Loop Grading System System Architecture**
-- 🌱 Learning: **RAG**
-- 🎨 Designing: **Web Site Desgining**
-- 🤖 Exploring: **AI & Automation**
+I'm developing **EvaluX AI**, an assignment evaluation system that keeps faculty involved in grading decisions. I'm exploring how retrieval-augmented generation (RAG) can connect feedback to course material.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
+### 💻 Languages & Web
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### 🎨 Design
 
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UI%2FUX_Design-000000?style=for-the-badge&logo=figma&logoColor=white"/>
-</p>
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-171923?style=for-the-badge)
 
 ### 🤖 AI & Data
 
-<p>
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-000000?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data_Science-000000?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Machine_Learning-000000?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-</p>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-192335?style=for-the-badge&logo=scikitlearn)
+![Data Science](https://img.shields.io/badge/Data_Science-192335?style=for-the-badge&logo=databricks)
+![RAG](https://img.shields.io/badge/RAG-192335?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite)
 
 ### 🔧 Tools
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-<details>
-<summary><b>📌 Project 01 — [Project Name]</b></summary>
+<details open>
+<summary><b>EvaluX AI · Assignment evaluation</b></summary>
 
-### [Project Name]
+Faculty can review suggested marks alongside rubric criteria and supporting material. I'm building the submission, evaluation and review workflows.
 
-**Description:**  
-[Write your actual project description here.]
-
-**Tech Stack:**  
-`[Technology 1]` ` [Technology 2]` ` [Technology 3]`
-
-**GitHub:** [Repository](YOUR_PROJECT_01_GITHUB_URL)
-
-**Live Demo:** [View Project](YOUR_PROJECT_01_LIVE_URL)
+**Stack** · React, FastAPI, SQLite, RAG
 
 </details>
 
-<br>
-
 <details>
-<summary><b>📌 Project 02 — [Project Name]</b></summary>
+<summary><b>Agentic Legal Assistant · Hackathon project</b></summary>
 
-### [Project Name]
+A prototype for reviewing contracts, drafting documents, researching legal questions and chatting with uploaded files.
 
-**Description:**  
-[Write your actual project description here.]
-
-**Tech Stack:**  
-`[Technology 1]` ` [Technology 2]` ` [Technology 3]`
-
-**GitHub:** [Repository](YOUR_PROJECT_02_GITHUB_URL)
-
-**Live Demo:** [View Project](YOUR_PROJECT_02_LIVE_URL)
+**Focus** · Document retrieval, source citations and AI workflows
 
 </details>
 
-<br>
-
-<details>
-<summary><b>📌 Project 03 — [Project Name]</b></summary>
-
-### [Project Name]
-
-**Description:**  
-[Write your actual project description here.]
-
-**Tech Stack:**  
-`[Technology 1]` ` [Technology 2]` ` [Technology 3]`
-
-**GitHub:** [Repository](YOUR_PROJECT_03_GITHUB_URL)
-
-**Live Demo:** [View Project](YOUR_PROJECT_03_LIVE_URL)
-
-</details>
-
-<br>
-
-<details>
-<summary><b>📌 Project 04 — [Project Name]</b></summary>
-
-### [Project Name]
-
-**Description:**  
-[Write your actual project description here.]
-
-**Tech Stack:**  
-`[Technology 1]` ` [Technology 2]` ` [Technology 3]`
-
-**GitHub:** [Repository](YOUR_PROJECT_04_GITHUB_URL)
-
-**Live Demo:** [View Project](YOUR_PROJECT_04_LIVE_URL)
-
-</details>
+[Explore my portfolio](https://mohamed-sharuk-portfolio.vercel.app/) · [Browse my repositories](https://github.com/Mohamedsharuk2110?tab=repositories)
 
 ---
 
@@ -175,45 +92,37 @@ Data Science and Software Development.</b>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Mohamedsharuk2110&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamedsharuk2110&layout=compact&hide_border=true&langs_count=8" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Mohamedsharuk2110&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true" height="165" alt="Mohamed Sharuk's GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamedsharuk2110&amp;layout=compact&amp;hide_border=true&amp;langs_count=8" height="165" alt="Most used languages in public repositories" />
 
 </div>
-
----
 
 ## 🔥 GitHub Streak
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Mohamedsharuk2110&hide_border=true" alt="GitHub Streak"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Mohamedsharuk2110&amp;hide_border=true" alt="GitHub contribution streak" />
+</p>
 
 ---
 
-# 📈 Contribution Activity
+## 📈 Contribution Activity
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mohamedsharuk2110/Mohamedsharuk2110/profile-assets/activity.svg" width="95%" alt="Daily GitHub contributions for the past 30 days" />
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamedsharuk2110&hide_border=true&area=true&custom_title=MOHAMED%20SHARUK%20-%20Contribution%20Activity" width="95%"/>
-
-</div>
-
----
-
-# 🐍 Contribution Graph
+## 🐍 Contribution Graph
 
 <div align="center">
 
 ### Watch my contributions come alive! 🚀
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamedsharuk2110/Mohamedsharuk2110/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamedsharuk2110/Mohamedsharuk2110/output/github-snake.svg">
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Mohamedsharuk2110/Mohamedsharuk2110/output/github-snake.svg" width="95%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamedsharuk2110/Mohamedsharuk2110/profile-assets/github-snake-dark.svg" />
+  <img alt="Snake animation following my GitHub contributions" src="https://raw.githubusercontent.com/Mohamedsharuk2110/Mohamedsharuk2110/profile-assets/github-snake.svg" width="95%" />
 </picture>
+
+[View my GitHub activity](https://github.com/Mohamedsharuk2110?tab=overview)
 
 </div>
 
@@ -221,63 +130,36 @@ Data Science and Software Development.</b>
 
 ## 🧠 Skills
 
-| Skill | Level / Focus |
-|---|---|
-| 🎨 UI/UX Design | Interface & User Experience |
-| ☕ Java | Programming |
-| 🐍 Python | AI & Data |
-| 🌐 Web Development | Frontend |
-| 🔧 Git & GitHub | Version Control |
-| 🤖 Artificial Intelligence | Exploration & Projects |
-| 📊 Data Science | Data & Analytics |
-| ⚙️ Automation | AI & Workflow Automation |
-
----
+| Skill | Focus |
+| --- | --- |
+| 🎨 UI/UX Design | User flows, wireframes and interactive prototypes |
+| ☕ Java | Object-oriented programming |
+| 🐍 Python | Data analysis and AI applications |
+| 🌐 Web Development | Responsive interfaces and REST APIs |
+| 🔧 Git & GitHub | Version control and collaboration |
+| 🤖 Artificial Intelligence | Retrieval and document processing |
+| 📊 Data Science | Visualisation and model evaluation |
+| ⚙️ Automation | Workflow design |
 
 ## 🎯 Areas of Interest
 
-<p align="center">
-
-`UI/UX Design` → `Product Design` → `Artificial Intelligence`
-
-`Data Science` → `Application Development` → `Automation`
-
-</p>
-
----
+Product design · Applied AI · Education technology · Data analytics · Automation
 
 ## 📚 Currently Learning
 
-- ☕ Advanced Java
-- 🔧 Git & GitHub
-- 🤖 AI-powered Applications
-- 📊 Data Science & Analytics
-- 🎨 UI/UX & Product Design
-- 🌐 Modern Web Development
+- Advanced Java and Git workflows
+- Retrieval quality and AI evaluation
+- Accessible web design and frontend development
 
 ---
 
 ## 🤝 Connect With Me
 
-<div align="center">
-
-<a href="https://github.com/Mohamedsharuk2110">
-<img src="https://img.shields.io/badge/GitHub-Mohamedsharuk2110-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
+- **Email** · [sharuk0410mohamed@gmail.com](mailto:sharuk0410mohamed@gmail.com)
+- **Phone** · +918668164545
+- **LinkedIn** · [Mohamed Sharukkhan](https://www.linkedin.com/in/mohamed-sharukkhan-87531732b)
+- **Portfolio** · [mohamed-sharuk-portfolio.vercel.app](https://mohamed-sharuk-portfolio.vercel.app/)
+- **GitHub** · [@Mohamedsharuk2110](https://github.com/Mohamedsharuk2110)
 
 ---
 
