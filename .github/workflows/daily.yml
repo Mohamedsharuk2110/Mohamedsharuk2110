@@ -1,0 +1,106 @@
+name: Daily coding challenge
+on:
+  push:
+    paths: ['.github/workflows/daily.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '47 1 * * *' # 07:17 IST
+
+permissions:
+  contents: write
+concurrency:
+  group: daily-coding
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare today's exercise
+        shell: python
+        run: |
+          import os
+          from pathlib import Path
+          from datetime import date, datetime
+          from zoneinfo import ZoneInfo
+          from urllib.parse import quote
+
+          today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+          folder = Path("daily-practice")
+          folder.mkdir(exist_ok=True)
+          start = folder / "start.txt"
+          if not start.exists():
+              start.write_text(today.isoformat() + "\n")
+          day = (today - date.fromisoformat(start.read_text().strip())).days
+          if day < 0:
+              raise ValueError("Check daily-practice/start.txt")
+          tasks = [
+              ("Second highest mark", "Return the second largest distinct mark, or -1 if absent.", "[80, 95, 95, 72]", "80", "All marks equal"),
+              ("Attendance", "Count students with at least 75 percent attendance.", "[74, 75, 90]", "2", "Empty list"),
+              ("Clean IDs", "Remove duplicate IDs while preserving first appearance.", "[4, 2, 4, 3]", "[4, 2, 3]", "One ID repeated"),
+              ("Reverse words", "Reverse word order and collapse whitespace.", "AI   for students", "students for AI", "Whitespace only"),
+              ("First unique", "Return the first character occurring once, or NONE.", "swiss", "w", "No unique character"),
+              ("Pair sum", "Return whether two different indices have values summing to the target.", "[3, 3, 7], target 6", "true", "Only one 3"),
+              ("Balanced brackets", "Validate nesting of parentheses and square brackets.", "([)]", "false", "Empty string"),
+              ("Missing ID", "Find the missing number from 1 through n given n-1 distinct IDs.", "n=5, [5, 3, 1, 2]", "4", "n=1"),
+              ("Best streak", "Find the longest run of consecutive ones.", "[1, 1, 0, 1]", "2", "All zeros"),
+              ("Binary search", "Find the first index of a target in a sorted list in logarithmic time, or -1.", "[1, 3, 3, 5], target 3", "1", "Target absent"),
+              ("Move zeros", "Move zeros to the end while retaining nonzero order.", "[0, 3, 0, 1]", "[3, 1, 0, 0]", "All zeros"),
+              ("Merge marks", "Merge two sorted lists in linear time.", "[1, 4], [2, 4]", "[1, 2, 4, 4]", "One empty list"),
+              ("Rolling maximum sum", "Find the largest sum of k adjacent values for valid k.", "[2, 8, 3, 1], k=2", "11", "All negative values"),
+              ("Longest unique substring", "Return the length of the longest substring without repeating characters.", "abba", "2", "Empty string"),
+              ("CA conversion", "Convert a mark out of 100 to a score out of 20 without rounding.", "87", "17.4", "Zero"),
+              ("Weighted score", "Compute 60 percent of the first mark plus 40 percent of the second.", "80, 90", "84", "Both marks 100"),
+              ("Median", "Find the median of nonempty unsorted marks.", "[80, 60, 90, 70]", "75", "One mark"),
+              ("Valid marks", "Keep only numeric marks from 0 through 100 and skip missing entries.", "[null, 0, 101, 80]", "[0, 80]", "All missing"),
+              ("Word frequency", "Count lowercase words after splitting on whitespace and ignoring case.", "AI ai ML", "{ai: 2, ml: 1}", "Multiple spaces"),
+              ("Review queue", "Return zero-based indices where two graders differ by more than 10 marks.", "[[70, 81], [90, 80]]", "[0]", "Exactly 10 apart"),
+              ("Rank results", "Sort by score descending, breaking ties by name ascending.", "B:90, A:90, C:70", "A, B, C", "All tied"),
+              ("Min-max scaling", "Scale nonempty values to [0,1]. Return zeros for a constant list.", "[2, 4, 6]", "[0, 0.5, 1]", "Constant list"),
+              ("Accuracy", "Return the fraction of matching labels for two equal nonempty lists.", "[1, 0, 1, 0], [1, 1, 1, 0]", "0.75", "All wrong"),
+              ("Precision", "Compute TP divided by TP plus FP, returning zero for a zero denominator.", "TP=3, FP=1", "0.75", "No positive predictions"),
+              ("Recall", "Compute TP divided by TP plus FN, returning zero for a zero denominator.", "TP=4, FN=1", "0.8", "No actual positives"),
+              ("F1 score", "Compute the harmonic mean of precision and recall, or zero when both are zero.", "0.5, 0.5", "0.5", "Zero precision"),
+              ("Dot product", "Compute the dot product of equal-length vectors.", "[1, 2], [3, 4]", "11", "Negative components"),
+              ("Cosine similarity", "Compute cosine similarity, returning zero for a zero vector.", "[1, 0], [0, 1]", "0", "Identical nonzero vectors"),
+              ("Document chunks", "Split tokens into windows of 3 with overlap 1. Stop once the end is reached.", "A B C D E", "[ABC, CDE]", "Two tokens"),
+              ("Retrieve a passage", "Choose the passage sharing the most distinct words with a query. Break ties by earliest index. Use zero-based indices.", "query: ai exam, passages: [ai, ai exam, sports]", "1", "No matching words")
+          ]
+          cycle, index = divmod(day, len(tasks))
+          title, task, sample, result, edge = tasks[index]
+          lang, ext = [("Python","py"),("Java","java")][(day + cycle) % 2]
+          stem = today.isoformat()
+          path = f"daily-practice/solutions/{stem}.{ext}"
+          link = "https://github.com/" + os.environ["GITHUB_REPOSITORY"] + "/new/" + quote(os.environ["GITHUB_REF_NAME"],safe="") + "?filename=" + quote(path,safe="")
+          bonus = "Add two tests." if cycle < 2 else "Add a randomized test and compare with a simple reference implementation."
+          text = f"""# Day {day+1} · {title}
+
+          {stem} · {lang} · Round {cycle+1}
+
+          {task}
+
+          | Example input | Expected output |
+          | --- | --- |
+          | `{sample}` | `{result}` |
+
+          **Edge case** — {edge}. {bonus} Explain time and space complexity in a comment.
+
+          [Write today's {lang} solution on GitHub]({link})
+
+          Save your own work in `{path}`. For Java use `class Main` without the public modifier.
+
+          This exercise was posted automatically. Only your own solution marks your practice.
+          """
+          (folder / "README.md").write_text(text, encoding="utf-8")
+      - name: Publish challenge without touching solutions or profile graphics
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- daily-practice/README.md daily-practice/start.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Post daily coding exercise [automated]"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF"
