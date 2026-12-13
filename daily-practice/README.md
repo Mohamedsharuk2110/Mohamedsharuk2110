@@ -1,17 +1,45 @@
-# Day 2 · Attendance
+# Daily Coding Challenge
 
-2026-12-13 · Java · Round 1
+## Day 2 — Reverse a String
 
-Count students with at least 75 percent attendance.
+| Details | Information |
+|---|---|
+| Date | 2026-12-13 |
+| Language | Java |
+| Difficulty | Beginner |
+| Challenge | 2/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `[74, 75, 90]` | `2` |
+---
 
-**Edge case** — Empty list. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-13.java)
+Reverse the given string.
 
-Save your own work in `daily-practice/solutions/2026-12-13.java`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`Hello`
+
+## Expected Output
+
+`olleH`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-13.java)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
