@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 3 · Clean IDs
 
-## Day 2 — Reverse a String
+2026-12-14 · Python · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-13 |
-| Language | Java |
-| Difficulty | Beginner |
-| Challenge | 2/30 |
-| Round | 1 |
+Remove duplicate IDs while preserving first appearance.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `[4, 2, 4, 3]` | `[4, 2, 3]` |
 
-## Problem Statement
+**Edge case** — One ID repeated. Add two tests. Explain time and space complexity in a comment.
 
-Reverse the given string.
+[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-14.py)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-14.py`. For Java use `class Main` without the public modifier.
 
-`Hello`
-
-## Expected Output
-
-`olleH`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-13.java)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
