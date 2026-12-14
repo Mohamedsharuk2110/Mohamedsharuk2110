@@ -1,17 +1,45 @@
-# Day 3 · Clean IDs
+# Daily Coding Challenge
 
-2026-12-14 · Python · Round 1
+## Day 3 — Palindrome
 
-Remove duplicate IDs while preserving first appearance.
+| Details | Information |
+|---|---|
+| Date | 2026-12-14 |
+| Language | Python |
+| Difficulty | Beginner |
+| Challenge | 3/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `[4, 2, 4, 3]` | `[4, 2, 3]` |
+---
 
-**Edge case** — One ID repeated. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-14.py)
+Check whether the string is a palindrome.
 
-Save your own work in `daily-practice/solutions/2026-12-14.py`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`madam`
+
+## Expected Output
+
+`True`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-14.py)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
