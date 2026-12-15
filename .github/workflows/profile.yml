@@ -1,0 +1,77 @@
+name: Update animated profile city and fish
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/profile.yml"
+      - "profile.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animated-profile
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Get pinned original profile-alive template
+        run: |
+          git init "$RUNNER_TEMP/template"
+          git -C "$RUNNER_TEMP/template" remote add origin https://github.com/Yadavbalbir/sudoengineer-resources.git
+          git -C "$RUNNER_TEMP/template" fetch --depth=1 origin 09b22bd677559a69616f3244c65a824c75a0e529
+          git -C "$RUNNER_TEMP/template" checkout --detach FETCH_HEAD
+          test "$(git -C "$RUNNER_TEMP/template" rev-parse HEAD)" = "09b22bd677559a69616f3244c65a824c75a0e529"
+      - name: Build original animated panels
+        run: |
+          python3 "$RUNNER_TEMP/template/github-profile/github-profile-alive/build.py" profile.json "$RUNNER_TEMP/generated"
+      - name: Render real contributions with continuous 3D city and fish animation
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: |
+          python3 "$RUNNER_TEMP/generated/scripts/city.py" "$PROFILE_LOGIN" "$RUNNER_TEMP/generated/profile/city-3d.svg" --accent "#d7ff3c"
+          python3 "$RUNNER_TEMP/generated/scripts/fish.py" "$PROFILE_LOGIN" "$RUNNER_TEMP/generated/profile/fish.svg" --accent "#d7ff3c"
+      - name: Validate graphics and stage new profile
+        shell: python
+        run: |
+          import os, shutil, pathlib, xml.etree.ElementTree as ET
+          p = pathlib.Path(os.environ["RUNNER_TEMP"]) / "generated"
+          svg_files = list((p / "assets").glob("*.svg")) + list((p / "profile").glob("*.svg"))
+          assert len(svg_files) >= 12, "Missing generated panels"
+          for f in svg_files:
+              root = ET.parse(f).getroot()
+              assert root.tag == "{http://www.w3.org/2000/svg}svg", f
+          for name in ("city-3d.svg", "fish.svg"):
+              data = (p / "profile" / name).read_text()
+              assert 'repeatCount="indefinite"' in data, "Missing continuous motion"
+          md = (p / "README.md").read_text()
+          assert "snake" not in md.lower()
+          import re
+          for rel in re.findall(r'<img src="([^"]+)"', md):
+              assert (p / rel).is_file(), rel
+          md += '\n<p align="center"><sub>Design adapted from <a href="https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile/github-profile-alive">github-profile-alive</a> by Balbir Yadav · Personal, non-commercial use.</sub></p>\n'
+          for folder in ("assets", "profile"):
+              pathlib.Path(folder).mkdir(exist_ok=True)
+              for f in (p / folder).glob("*.svg"):
+                  shutil.copyfile(f, pathlib.Path(folder) / f.name)
+          pathlib.Path("README.md").write_text(md)
+      - name: Publish validated profile images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md assets/*.svg profile/*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh animated profile city, fish and panels"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

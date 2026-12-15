@@ -1,0 +1,82 @@
+{
+  "username": "Mohamedsharuk2110",
+  "name": "Mohamed Sharuk",
+  "accent": "#d7ff3c",
+  "roles": [
+    "AI & Data Science",
+    "UI/UX Designer",
+    "Developer"
+  ],
+  "chips": [
+    "@Mohamedsharuk2110",
+    "building in public"
+  ],
+  "headlines": [
+    "I design experiences and build intelligent systems.",
+    "Bringing AI, data science and design together.",
+    "Building EvaluX AI for academic evaluation."
+  ],
+  "about": "I'm a third-year B.Tech AI & Data Science student at Dhaanish Ahmed Institute of Technology, Coimbatore. I build AI-powered web applications, design intuitive interfaces, and explore RAG, machine learning and automation.",
+  "now": "Building EvaluX AI and improving my AI engineering skills.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Mohamed Sharuk",
+      "url": "https://www.linkedin.com/in/mohamed-sharukkhan-87531732b"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@Mohamedsharuk2110",
+      "url": "https://github.com/Mohamedsharuk2110"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "My Portfolio",
+      "url": "https://mohamed-sharuk-portfolio.vercel.app/"
+    }
+  ],
+  "work_subtitle": "AI, design and engineering projects",
+  "projects": [
+    {
+      "repo": "Evalux-AI",
+      "description": "AI-assisted assignment evaluation with RAG, rubrics and faculty review.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "RAG-Project",
+      "description": "Document-grounded AI assistant for student loan eligibility questions.",
+      "language": "Python",
+      "language_color": "#3572a5"
+    },
+    {
+      "repo": "My-Portfolio",
+      "description": "Interactive portfolio with 3D project visuals and responsive design.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "Minty-AI-Chatbot",
+      "description": "Hugging Face Qwen3 chatbot with conversation memory and few-shot prompting.",
+      "language": "Python",
+      "language_color": "#3572a5"
+    }
+  ],
+  "tools": [
+    "py",
+    "java",
+    "js",
+    "ts",
+    "react",
+    "nextjs",
+    "fastapi",
+    "sqlite",
+    "postgres",
+    "figma",
+    "git",
+    "github"
+  ]
+}

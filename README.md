@@ -111,23 +111,6 @@ A prototype for reviewing contracts, drafting documents, researching legal quest
   <img src="./assets/profile/activity.svg" width="95%" alt="Daily GitHub contributions for the past 30 days" />
 </p>
 
-## 🐍 Contribution Graph
-
-<div align="center">
-
-### Watch my contributions come alive! 🚀
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/github-snake-dark.svg" />
-  <img alt="Snake animation following my GitHub contributions" src="./assets/profile/github-snake.svg" width="95%" />
-</picture>
-
-[View my GitHub activity](https://github.com/Mohamedsharuk2110?tab=overview)
-
-</div>
-
----
-
 ## 🧠 Skills
 
 | Skill | Focus |
