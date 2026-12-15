@@ -35,4 +35,23 @@
   <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Mohamedsharuk2110's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
 </p>
 
+<!-- neon-addons:start -->
+<p align="center">
+  <img src="assets/neon-galaxy.svg" width="100%" alt="Animated project galaxy and AI neural core: EvaluX AI, RAG Project, Minty AI, My Portfolio">
+</p>
+
+<p align="center">
+  <img src="assets/neon-focus.svg" width="49%" alt="Animated lo-fi focus-mode visual, not live playback">
+  <img src="assets/neon-learning.svg" width="49%" alt="Current learning: agentic AI, LLMs and RAG, system design">
+</p>
+
+<p align="center">
+  <img src="profile/neon-activity.svg" width="100%" alt="Real GitHub contribution calendar, public code language mix, and verified milestones">
+</p>
+
+<p align="center">
+  <img src="assets/neon-quote.svg" width="100%" alt="Developer motto: Turn ideas into intelligent solutions.">
+</p>
+<!-- neon-addons:end -->
+
 <p align="center"><sub>Design adapted from <a href="https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile/github-profile-alive">github-profile-alive</a> by Balbir Yadav · Personal, non-commercial use.</sub></p>

@@ -8,6 +8,8 @@ on:
     paths:
       - ".github/workflows/profile.yml"
       - "profile.json"
+      - "scripts/neon_activity.py"
+      - "assets/neon-*.svg"
 
 permissions:
   contents: write
@@ -42,6 +44,13 @@ jobs:
         run: |
           python3 "$RUNNER_TEMP/generated/scripts/city.py" "$PROFILE_LOGIN" "$RUNNER_TEMP/generated/profile/city-3d.svg" --accent "#d7ff3c"
           python3 "$RUNNER_TEMP/generated/scripts/fish.py" "$PROFILE_LOGIN" "$RUNNER_TEMP/generated/profile/fish.svg" --accent "#d7ff3c"
+      - name: Render contribution calendar, languages and verified milestones
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: |
+          cp scripts/neon_activity.py "$RUNNER_TEMP/generated/scripts/neon_activity.py"
+          python3 "$RUNNER_TEMP/generated/scripts/neon_activity.py" "$PROFILE_LOGIN" "$RUNNER_TEMP/generated/profile/neon-activity.svg"
       - name: Validate graphics and stage new profile
         shell: python
         run: |
@@ -52,7 +61,7 @@ jobs:
           for f in svg_files:
               root = ET.parse(f).getroot()
               assert root.tag == "{http://www.w3.org/2000/svg}svg", f
-          for name in ("city-3d.svg", "fish.svg"):
+          for name in ("city-3d.svg", "fish.svg", "neon-activity.svg"):
               data = (p / "profile" / name).read_text()
               assert 'repeatCount="indefinite"' in data, "Missing continuous motion"
           md = (p / "README.md").read_text()
@@ -60,6 +69,9 @@ jobs:
           import re
           for rel in re.findall(r'<img src="([^"]+)"', md):
               assert (p / rel).is_file(), rel
+          for f in pathlib.Path("assets").glob("neon-*.svg"):
+              ET.parse(f)
+          md += "\n<!-- neon-addons:start -->\n<p align=\"center\">\n  <img src=\"assets/neon-galaxy.svg\" width=\"100%\" alt=\"Animated project galaxy and AI neural core: EvaluX AI, RAG Project, Minty AI, My Portfolio\">\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/neon-focus.svg\" width=\"49%\" alt=\"Animated lo-fi focus-mode visual, not live playback\">\n  <img src=\"assets/neon-learning.svg\" width=\"49%\" alt=\"Current learning: agentic AI, LLMs and RAG, system design\">\n</p>\n\n<p align=\"center\">\n  <img src=\"profile/neon-activity.svg\" width=\"100%\" alt=\"Real GitHub contribution calendar, public code language mix, and verified milestones\">\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/neon-quote.svg\" width=\"100%\" alt=\"Developer motto: Turn ideas into intelligent solutions.\">\n</p>\n<!-- neon-addons:end -->\n\n"
           md += '\n<p align="center"><sub>Design adapted from <a href="https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile/github-profile-alive">github-profile-alive</a> by Balbir Yadav · Personal, non-commercial use.</sub></p>\n'
           for folder in ("assets", "profile"):
               pathlib.Path(folder).mkdir(exist_ok=True)
