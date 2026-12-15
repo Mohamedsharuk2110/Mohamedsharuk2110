@@ -1,155 +1,38 @@
-<div align="center">
-
-# 👋 Hi, I'm Mohamed Sharuk
-
-### AI & Data Science Engineering Student · UI/UX Designer · Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Designing+interfaces+in+Figma;Building+AI+tools+with+Python;Learning+Java+and+automation" alt="Designing interfaces in Figma, building AI tools with Python and learning Java" />
-
-I design interfaces and build AI-powered web applications. My current focus is helping educators review assignments and explain grades.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohamedsharuk2110)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohamed-sharukkhan-87531732b)
-[![Portfolio](https://img.shields.io/badge/Portfolio-5046E5?style=for-the-badge&logo=vercel&logoColor=white)](https://mohamed-sharuk-portfolio.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharuk0410mohamed@gmail.com)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a third-year B.Tech student in Artificial Intelligence and Data Science at Dhaanish Ahmed Institute of Technology, Coimbatore.
-
-- 🎨 I prototype user journeys in Figma and build responsive interfaces.
-- 📊 I use Python to explore data and evaluate machine learning models.
-- ☕ I'm strengthening my Java skills through hands-on projects.
-
-## 🔭 Currently Working On
-
-I'm developing **EvaluX AI**, an assignment evaluation system that keeps faculty involved in grading decisions. I'm exploring how retrieval-augmented generation (RAG) can connect feedback to course material.
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages & Web
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### 🎨 Design
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-171923?style=for-the-badge)
-
-### 🤖 AI & Data
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-192335?style=for-the-badge&logo=scikitlearn)
-![Data Science](https://img.shields.io/badge/Data_Science-192335?style=for-the-badge&logo=databricks)
-![RAG](https://img.shields.io/badge/RAG-192335?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite)
-
-### 🔧 Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-<details open>
-<summary><b>EvaluX AI · Assignment evaluation</b></summary>
-
-Faculty can review suggested marks alongside rubric criteria and supporting material. I'm building the submission, evaluation and review workflows.
-
-**Stack** · React, FastAPI, SQLite, RAG
-
-</details>
-
-<details>
-<summary><b>Agentic Legal Assistant · Hackathon project</b></summary>
-
-A prototype for reviewing contracts, drafting documents, researching legal questions and chatting with uploaded files.
-
-**Focus** · Document retrieval, source citations and AI workflows
-
-</details>
-
-[Explore my portfolio](https://mohamed-sharuk-portfolio.vercel.app/) · [Browse my repositories](https://github.com/Mohamedsharuk2110?tab=repositories)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="./assets/profile/stats.svg" height="165" alt="Mohamed Sharuk's GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamedsharuk2110&amp;layout=compact&amp;hide_border=true&amp;langs_count=8" height="165" alt="Most used languages in public repositories" />
-
-</div>
-
-## 🔥 GitHub Streak
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mohamedsharuk2110&amp;hide_border=true" alt="GitHub contribution streak" />
+  <img src="assets/hero.svg" width="100%" alt="Mohamed Sharuk. AI &amp; Data Science / UI/UX Designer / Developer.">
 </p>
 
----
-
-## 📈 Contribution Activity
-
 <p align="center">
-  <img src="./assets/profile/activity.svg" width="95%" alt="Daily GitHub contributions for the past 30 days" />
+  <img src="assets/about.svg" width="100%" alt="I design experiences and build intelligent systems. Bringing AI, data science and design together. Building EvaluX AI for academic evaluation. I&#x27;m a third-year B.Tech AI &amp; Data Science student at Dhaanish Ahmed Institute of Technology, Coimbatore. I build AI-powered web applications, design intuitive interfaces, and explore RAG, machine learning and automation. Right now: Building EvaluX AI and improving my AI engineering skills.">
 </p>
 
-## 🧠 Skills
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-sharukkhan-87531732b"><img src="assets/link-1.svg" width="32%" alt="LinkedIn Mohamed Sharuk"></a>
+  <a href="https://github.com/Mohamedsharuk2110"><img src="assets/link-2.svg" width="32%" alt="GitHub @Mohamedsharuk2110"></a>
+  <a href="https://mohamed-sharuk-portfolio.vercel.app/"><img src="assets/link-3.svg" width="32%" alt="Portfolio My Portfolio"></a>
+</p>
 
-| Skill | Focus |
-| --- | --- |
-| 🎨 UI/UX Design | User flows, wireframes and interactive prototypes |
-| ☕ Java | Object-oriented programming |
-| 🐍 Python | Data analysis and AI applications |
-| 🌐 Web Development | Responsive interfaces and REST APIs |
-| 🔧 Git & GitHub | Version control and collaboration |
-| 🤖 Artificial Intelligence | Retrieval and document processing |
-| 📊 Data Science | Visualisation and model evaluation |
-| ⚙️ Automation | Workflow design |
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-## 🎯 Areas of Interest
+<p align="center">
+  <a href="https://github.com/Mohamedsharuk2110/Evalux-AI"><img src="assets/project-1.svg" width="49%" alt="Evalux-AI: AI-assisted assignment evaluation with RAG, rubrics and faculty review."></a>
+  <a href="https://github.com/Mohamedsharuk2110/RAG-Project"><img src="assets/project-2.svg" width="49%" alt="RAG-Project: Document-grounded AI assistant for student loan eligibility questions."></a>
+  <a href="https://github.com/Mohamedsharuk2110/My-Portfolio"><img src="assets/project-3.svg" width="49%" alt="My-Portfolio: Interactive portfolio with 3D project visuals and responsive design."></a>
+  <a href="https://github.com/Mohamedsharuk2110/Minty-AI-Chatbot"><img src="assets/project-4.svg" width="49%" alt="Minty-AI-Chatbot: Hugging Face Qwen3 chatbot with conversation memory and few-shot prompting."></a>
+</p>
 
-Product design · Applied AI · Education technology · Data analytics · Automation
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, java, js, ts, react, nextjs, fastapi, sqlite, postgres, figma, git, github">
+</p>
 
-## 📚 Currently Learning
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Mohamedsharuk2110's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-- Advanced Java and Git workflows
-- Retrieval quality and AI evaluation
-- Accessible web design and frontend development
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Mohamedsharuk2110's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
 
----
-
-## 🤝 Connect With Me
-
-- **Email** · [sharuk0410mohamed@gmail.com](mailto:sharuk0410mohamed@gmail.com)
-- **Phone** · +918668164545
-- **LinkedIn** · [Mohamed Sharukkhan](https://www.linkedin.com/in/mohamed-sharukkhan-87531732b)
-- **Portfolio** · [mohamed-sharuk-portfolio.vercel.app](https://mohamed-sharuk-portfolio.vercel.app/)
-- **GitHub** · [@Mohamedsharuk2110](https://github.com/Mohamedsharuk2110)
-
----
-
-<div align="center">
-
-### 💡 Building. Learning. Designing. Innovating.
-
-**Thanks for visiting my profile! Let's build something meaningful together. 🚀**
-
-</div>
+<p align="center"><sub>Design adapted from <a href="https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile/github-profile-alive">github-profile-alive</a> by Balbir Yadav · Personal, non-commercial use.</sub></p>
