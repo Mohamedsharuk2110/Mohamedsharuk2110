@@ -1,17 +1,45 @@
-# Day 6 · Pair sum
+# Daily Coding Challenge
 
-2026-12-17 · Java · Round 1
+## Day 6 — Fibonacci Series
 
-Return whether two different indices have values summing to the target.
+| Details | Information |
+|---|---|
+| Date | 2026-12-17 |
+| Language | Java |
+| Difficulty | Beginner |
+| Challenge | 6/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `[3, 3, 7], target 6` | `true` |
+---
 
-**Edge case** — Only one 3. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-17.java)
+Generate the first N Fibonacci numbers.
 
-Save your own work in `daily-practice/solutions/2026-12-17.java`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`5`
+
+## Expected Output
+
+`[0, 1, 1, 2, 3]`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-17.java)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
