@@ -1,17 +1,45 @@
-# Day 7 · Balanced brackets
+# Daily Coding Challenge
 
-2026-12-18 · Python · Round 1
+## Day 7 — Remove Duplicates
 
-Validate nesting of parentheses and square brackets.
+| Details | Information |
+|---|---|
+| Date | 2026-12-18 |
+| Language | Python |
+| Difficulty | Beginner |
+| Challenge | 7/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `([)]` | `false` |
+---
 
-**Edge case** — Empty string. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-18.py)
+Remove duplicates while preserving order.
 
-Save your own work in `daily-practice/solutions/2026-12-18.py`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`[1, 2, 2, 3]`
+
+## Expected Output
+
+`[1, 2, 3]`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-18.py)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
