@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 7 · Balanced brackets
 
-## Day 6 — Fibonacci Series
+2026-12-18 · Python · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-17 |
-| Language | Java |
-| Difficulty | Beginner |
-| Challenge | 6/30 |
-| Round | 1 |
+Validate nesting of parentheses and square brackets.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `([)]` | `false` |
 
-## Problem Statement
+**Edge case** — Empty string. Add two tests. Explain time and space complexity in a comment.
 
-Generate the first N Fibonacci numbers.
+[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-18.py)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-18.py`. For Java use `class Main` without the public modifier.
 
-`5`
-
-## Expected Output
-
-`[0, 1, 1, 2, 3]`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-17.java)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
