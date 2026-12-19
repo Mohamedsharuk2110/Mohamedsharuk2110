@@ -1,17 +1,45 @@
-# Day 8 · Missing ID
+# Daily Coding Challenge
 
-2026-12-19 · Java · Round 1
+## Day 8 — Binary Search
 
-Find the missing number from 1 through n given n-1 distinct IDs.
+| Details | Information |
+|---|---|
+| Date | 2026-12-19 |
+| Language | Java |
+| Difficulty | Intermediate |
+| Challenge | 8/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `n=5, [5, 3, 1, 2]` | `4` |
+---
 
-**Edge case** — n=1. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-19.java)
+Find the zero-based index of a target.
 
-Save your own work in `daily-practice/solutions/2026-12-19.java`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`[1, 3, 5, 7], target=5`
+
+## Expected Output
+
+`2`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-19.java)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
