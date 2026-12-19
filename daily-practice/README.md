@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 8 · Missing ID
 
-## Day 7 — Remove Duplicates
+2026-12-19 · Java · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-18 |
-| Language | Python |
-| Difficulty | Beginner |
-| Challenge | 7/30 |
-| Round | 1 |
+Find the missing number from 1 through n given n-1 distinct IDs.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `n=5, [5, 3, 1, 2]` | `4` |
 
-## Problem Statement
+**Edge case** — n=1. Add two tests. Explain time and space complexity in a comment.
 
-Remove duplicates while preserving order.
+[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-19.java)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-19.java`. For Java use `class Main` without the public modifier.
 
-`[1, 2, 2, 3]`
-
-## Expected Output
-
-`[1, 2, 3]`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-18.py)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
