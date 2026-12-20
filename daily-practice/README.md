@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 9 · Best streak
 
-## Day 8 — Binary Search
+2026-12-20 · Python · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-19 |
-| Language | Java |
-| Difficulty | Intermediate |
-| Challenge | 8/30 |
-| Round | 1 |
+Find the longest run of consecutive ones.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `[1, 1, 0, 1]` | `2` |
 
-## Problem Statement
+**Edge case** — All zeros. Add two tests. Explain time and space complexity in a comment.
 
-Find the zero-based index of a target.
+[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-20.py)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-20.py`. For Java use `class Main` without the public modifier.
 
-`[1, 3, 5, 7], target=5`
-
-## Expected Output
-
-`2`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-19.java)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
