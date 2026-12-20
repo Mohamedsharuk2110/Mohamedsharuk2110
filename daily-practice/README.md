@@ -1,17 +1,45 @@
-# Day 9 · Best streak
+# Daily Coding Challenge
 
-2026-12-20 · Python · Round 1
+## Day 9 — Missing Number
 
-Find the longest run of consecutive ones.
+| Details | Information |
+|---|---|
+| Date | 2026-12-20 |
+| Language | Python |
+| Difficulty | Intermediate |
+| Challenge | 9/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `[1, 1, 0, 1]` | `2` |
+---
 
-**Edge case** — All zeros. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-20.py)
+Find the missing number from 1 to 5.
 
-Save your own work in `daily-practice/solutions/2026-12-20.py`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`[1, 2, 4, 5]`
+
+## Expected Output
+
+`3`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-20.py)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
