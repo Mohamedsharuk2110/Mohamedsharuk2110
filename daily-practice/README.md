@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 10 · Binary search
 
-## Day 9 — Missing Number
+2026-12-21 · Java · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-20 |
-| Language | Python |
-| Difficulty | Intermediate |
-| Challenge | 9/30 |
-| Round | 1 |
+Find the first index of a target in a sorted list in logarithmic time, or -1.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `[1, 3, 3, 5], target 3` | `1` |
 
-## Problem Statement
+**Edge case** — Target absent. Add two tests. Explain time and space complexity in a comment.
 
-Find the missing number from 1 to 5.
+[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-21.java)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-21.java`. For Java use `class Main` without the public modifier.
 
-`[1, 2, 4, 5]`
-
-## Expected Output
-
-`3`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-20.py)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
