@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 11 · Move zeros
 
-## Day 10 — Two Sum
+2026-12-22 · Python · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-21 |
-| Language | Java |
-| Difficulty | Intermediate |
-| Challenge | 10/30 |
-| Round | 1 |
+Move zeros to the end while retaining nonzero order.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `[0, 3, 0, 1]` | `[3, 1, 0, 0]` |
 
-## Problem Statement
+**Edge case** — All zeros. Add two tests. Explain time and space complexity in a comment.
 
-Return indices of two numbers adding to target.
+[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-22.py)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-22.py`. For Java use `class Main` without the public modifier.
 
-`[2, 7, 11, 15], target=9`
-
-## Expected Output
-
-`[0, 1]`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-21.java)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
