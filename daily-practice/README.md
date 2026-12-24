@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 13 · Rolling maximum sum
 
-## Day 12 — Balanced Parentheses
+2026-12-24 · Python · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-23 |
-| Language | Java |
-| Difficulty | Intermediate |
-| Challenge | 12/30 |
-| Round | 1 |
+Find the largest sum of k adjacent values for valid k.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `[2, 8, 3, 1], k=2` | `11` |
 
-## Problem Statement
+**Edge case** — All negative values. Add two tests. Explain time and space complexity in a comment.
 
-Check whether brackets are balanced.
+[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-24.py)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-24.py`. For Java use `class Main` without the public modifier.
 
-`([])`
-
-## Expected Output
-
-`True`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-23.java)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
