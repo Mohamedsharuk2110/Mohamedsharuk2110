@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 14 · Longest unique substring
 
-## Day 13 — Move Zeroes
+2026-12-25 · Java · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-24 |
-| Language | Python |
-| Difficulty | Intermediate |
-| Challenge | 13/30 |
-| Round | 1 |
+Return the length of the longest substring without repeating characters.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `abba` | `2` |
 
-## Problem Statement
+**Edge case** — Empty string. Add two tests. Explain time and space complexity in a comment.
 
-Move all zeroes to the end.
+[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-25.java)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-25.java`. For Java use `class Main` without the public modifier.
 
-`[0, 1, 0, 3]`
-
-## Expected Output
-
-`[1, 3, 0, 0]`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-24.py)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
