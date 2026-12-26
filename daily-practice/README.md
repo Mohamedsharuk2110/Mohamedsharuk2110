@@ -1,17 +1,45 @@
-# Day 15 · CA conversion
+# Daily Coding Challenge
 
-2026-12-26 · Python · Round 1
+## Day 15 — EvaluX CA Conversion
 
-Convert a mark out of 100 to a score out of 20 without rounding.
+| Details | Information |
+|---|---|
+| Date | 2026-12-26 |
+| Language | Python |
+| Difficulty | Intermediate |
+| Challenge | 15/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `87` | `17.4` |
+---
 
-**Edge case** — Zero. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-26.py)
+Convert marks out of 100 into marks out of 20.
 
-Save your own work in `daily-practice/solutions/2026-12-26.py`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`85`
+
+## Expected Output
+
+`17`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-26.py)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
