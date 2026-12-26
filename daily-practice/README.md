@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 15 · CA conversion
 
-## Day 14 — Merge Sorted Arrays
+2026-12-26 · Python · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-25 |
-| Language | Java |
-| Difficulty | Intermediate |
-| Challenge | 14/30 |
-| Round | 1 |
+Convert a mark out of 100 to a score out of 20 without rounding.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `87` | `17.4` |
 
-## Problem Statement
+**Edge case** — Zero. Add two tests. Explain time and space complexity in a comment.
 
-Merge two sorted arrays.
+[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-26.py)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-26.py`. For Java use `class Main` without the public modifier.
 
-`[1, 3], [2, 4]`
-
-## Expected Output
-
-`[1, 2, 3, 4]`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-25.java)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
