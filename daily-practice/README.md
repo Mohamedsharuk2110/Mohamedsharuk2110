@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 17 · Median
 
-## Day 16 — Weighted Evaluation
+2026-12-28 · Python · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-27 |
-| Language | Java |
-| Difficulty | Intermediate |
-| Challenge | 16/30 |
-| Round | 1 |
+Find the median of nonempty unsorted marks.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `[80, 60, 90, 70]` | `75` |
 
-## Problem Statement
+**Edge case** — One mark. Add two tests. Explain time and space complexity in a comment.
 
-Calculate marks using 60:40 weightage.
+[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-28.py)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-28.py`. For Java use `class Main` without the public modifier.
 
-`80, 90`
-
-## Expected Output
-
-`84`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-27.java)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
