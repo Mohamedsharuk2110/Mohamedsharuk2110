@@ -1,17 +1,45 @@
-# Day 17 · Median
+# Daily Coding Challenge
 
-2026-12-28 · Python · Round 1
+## Day 17 — Average Marks
 
-Find the median of nonempty unsorted marks.
+| Details | Information |
+|---|---|
+| Date | 2026-12-28 |
+| Language | Python |
+| Difficulty | Intermediate |
+| Challenge | 17/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `[80, 60, 90, 70]` | `75` |
+---
 
-**Edge case** — One mark. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-28.py)
+Calculate average student marks.
 
-Save your own work in `daily-practice/solutions/2026-12-28.py`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`[70, 80, 90]`
+
+## Expected Output
+
+`80`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-28.py)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
