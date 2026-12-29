@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 18 · Valid marks
 
-## Day 17 — Average Marks
+2026-12-29 · Java · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-28 |
-| Language | Python |
-| Difficulty | Intermediate |
-| Challenge | 17/30 |
-| Round | 1 |
+Keep only numeric marks from 0 through 100 and skip missing entries.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `[null, 0, 101, 80]` | `[0, 80]` |
 
-## Problem Statement
+**Edge case** — All missing. Add two tests. Explain time and space complexity in a comment.
 
-Calculate average student marks.
+[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-29.java)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-29.java`. For Java use `class Main` without the public modifier.
 
-`[70, 80, 90]`
-
-## Expected Output
-
-`80`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-28.py)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
