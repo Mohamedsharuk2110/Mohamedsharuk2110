@@ -1,17 +1,45 @@
-# Day 18 · Valid marks
+# Daily Coding Challenge
 
-2026-12-29 · Java · Round 1
+## Day 18 — Grade Classification
 
-Keep only numeric marks from 0 through 100 and skip missing entries.
+| Details | Information |
+|---|---|
+| Date | 2026-12-29 |
+| Language | Java |
+| Difficulty | Intermediate |
+| Challenge | 18/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `[null, 0, 101, 80]` | `[0, 80]` |
+---
 
-**Edge case** — All missing. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-29.java)
+Return A for 90 or above, otherwise B.
 
-Save your own work in `daily-practice/solutions/2026-12-29.java`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`95`
+
+## Expected Output
+
+`A`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-29.java)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
