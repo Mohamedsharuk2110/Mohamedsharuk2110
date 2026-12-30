@@ -1,17 +1,45 @@
-# Day 19 · Word frequency
+# Daily Coding Challenge
 
-2026-12-30 · Python · Round 1
+## Day 19 — Attendance Calculator
 
-Count lowercase words after splitting on whitespace and ignoring case.
+| Details | Information |
+|---|---|
+| Date | 2026-12-30 |
+| Language | Python |
+| Difficulty | Intermediate |
+| Challenge | 19/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `AI ai ML` | `{ai: 2, ml: 1}` |
+---
 
-**Edge case** — Multiple spaces. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-30.py)
+Calculate attendance percentage.
 
-Save your own work in `daily-practice/solutions/2026-12-30.py`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`45 attended, 50 total`
+
+## Expected Output
+
+`90%`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-30.py)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
