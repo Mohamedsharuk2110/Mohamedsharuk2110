@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 19 · Word frequency
 
-## Day 18 — Grade Classification
+2026-12-30 · Python · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-29 |
-| Language | Java |
-| Difficulty | Intermediate |
-| Challenge | 18/30 |
-| Round | 1 |
+Count lowercase words after splitting on whitespace and ignoring case.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `AI ai ML` | `{ai: 2, ml: 1}` |
 
-## Problem Statement
+**Edge case** — Multiple spaces. Add two tests. Explain time and space complexity in a comment.
 
-Return A for 90 or above, otherwise B.
+[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2026-12-30.py)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2026-12-30.py`. For Java use `class Main` without the public modifier.
 
-`95`
-
-## Expected Output
-
-`A`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-29.java)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
