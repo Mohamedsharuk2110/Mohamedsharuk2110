@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 21 · Rank results
 
-## Day 20 — Student Ranking
+2027-01-01 · Python · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2026-12-31 |
-| Language | Java |
-| Difficulty | Intermediate |
-| Challenge | 20/30 |
-| Round | 1 |
+Sort by score descending, breaking ties by name ascending.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `B:90, A:90, C:70` | `A, B, C` |
 
-## Problem Statement
+**Edge case** — All tied. Add two tests. Explain time and space complexity in a comment.
 
-Sort marks in descending order.
+[Write today's Python solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2027-01-01.py)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2027-01-01.py`. For Java use `class Main` without the public modifier.
 
-`[75, 95, 85]`
-
-## Expected Output
-
-`[95, 85, 75]`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2026-12-31.java)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
