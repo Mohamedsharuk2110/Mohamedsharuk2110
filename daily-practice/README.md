@@ -1,45 +1,17 @@
-# Daily Coding Challenge
+# Day 22 · Min-max scaling
 
-## Day 21 — Human Review Detection
+2027-01-02 · Java · Round 1
 
-| Details | Information |
-|---|---|
-| Date | 2027-01-01 |
-| Language | Python |
-| Difficulty | Intermediate |
-| Challenge | 21/30 |
-| Round | 1 |
+Scale nonempty values to [0,1]. Return zeros for a constant list.
 
----
+| Example input | Expected output |
+| --- | --- |
+| `[2, 4, 6]` | `[0, 0.5, 1]` |
 
-## Problem Statement
+**Edge case** — Constant list. Add two tests. Explain time and space complexity in a comment.
 
-Flag score differences greater than 10.
+[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2027-01-02.java)
 
-## Sample Input
+Save your own work in `daily-practice/solutions/2027-01-02.java`. For Java use `class Main` without the public modifier.
 
-`70, 85`
-
-## Expected Output
-
-`Review Required`
-
-## Your Tasks
-
-- [ ] Understand the problem
-- [ ] Write your own solution
-- [ ] Test edge cases
-- [ ] Calculate time complexity
-- [ ] Calculate space complexity
-
----
-
-## Submit Your Solution
-
-[Write today's Python solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2027-01-01.py)
-
----
-
-**Mohamed Sharuk | AI & Data Science**
-
-Learn. Practice. Improve. Repeat.
+This exercise was posted automatically. Only your own solution marks your practice.
