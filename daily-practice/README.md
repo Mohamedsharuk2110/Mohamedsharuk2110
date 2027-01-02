@@ -1,17 +1,45 @@
-# Day 22 · Min-max scaling
+# Daily Coding Challenge
 
-2027-01-02 · Java · Round 1
+## Day 22 — Mean Calculation
 
-Scale nonempty values to [0,1]. Return zeros for a constant list.
+| Details | Information |
+|---|---|
+| Date | 2027-01-02 |
+| Language | Java |
+| Difficulty | Advanced |
+| Challenge | 22/30 |
+| Round | 1 |
 
-| Example input | Expected output |
-| --- | --- |
-| `[2, 4, 6]` | `[0, 0.5, 1]` |
+---
 
-**Edge case** — Constant list. Add two tests. Explain time and space complexity in a comment.
+## Problem Statement
 
-[Write today's Java solution on GitHub](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice%2Fsolutions%2F2027-01-02.java)
+Calculate arithmetic mean.
 
-Save your own work in `daily-practice/solutions/2027-01-02.java`. For Java use `class Main` without the public modifier.
+## Sample Input
 
-This exercise was posted automatically. Only your own solution marks your practice.
+`[2, 4, 6, 8]`
+
+## Expected Output
+
+`5`
+
+## Your Tasks
+
+- [ ] Understand the problem
+- [ ] Write your own solution
+- [ ] Test edge cases
+- [ ] Calculate time complexity
+- [ ] Calculate space complexity
+
+---
+
+## Submit Your Solution
+
+[Write today's Java solution](https://github.com/Mohamedsharuk2110/Mohamedsharuk2110/new/main?filename=daily-practice/solutions/2027-01-02.java)
+
+---
+
+**Mohamed Sharuk | AI & Data Science**
+
+Learn. Practice. Improve. Repeat.
